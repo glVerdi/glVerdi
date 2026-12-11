@@ -1,6 +1,6 @@
 # 👨🏻‍💻 Gabriel Verdi
 
-Me chamo Gabriel Leoncio Verdi, tenho 25 anos e sou natural do Rio Grande do Sul. Atualmente sou Ciência da Computação na PUCRS. Gosto muito de aprender sobre tecnologia e me aprofundar cada vez mais em áreas que estou interessado, que é o caso de Front-end, Back-end e Inteligência Artificial.
+Olá! Sou Gabriel Leoncio Verdi, formado em Ciência da Computação pela PUCRS. Sou de Caxias do Sul, no Rio Grande do Sul, e atualmente trabalho na Unimed Serra Gaúcha. Gosto de tecnologia e estou sempre buscando aprender e aprofundar meus conhecimentos em diferentes áreas.
 
 <div>
   <a href = "mailto:gabrielverdi37@gmail.com"><img src="https://img.shields.io/badge/-Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
@@ -12,22 +12,14 @@ Me chamo Gabriel Leoncio Verdi, tenho 25 anos e sou natural do Rio Grande do Sul
 
 ---
 
-### 🤖 Lingugens e Tecnologias
-<div style="display: inline_block"><br>
-  <img align="left" alt="Gabriel-Java" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg">
-  <img align="left" alt="Gabriel-CSS" width="30px" style="padding-right: 10px"src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="left" alt="Gabriel-Python" width="30px" style="padding-right: 10px;" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  <img align="left" alt="Gabriel-HTML" width="30px" style="padding-right: 10px;" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="left" alt="Gabriel-C" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg">
-  <img align="left" alt="Gabriel-Js" width="30px" style="padding-right: 10px;" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-</div>
+### 🤖 Linguagens e tecnologias
 
-<br/>
-<br/>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,c ,py,html,css,js" alt="Java, C, Python, HTML, CSS e JavaScript" />
+</p>
 
-### 📊 Estatísticas
-<div>
-  <a href="https://github.com/glVerdi">
-  <img height="200" style="padding-right: 10px" src="https://github-readme-stats.vercel.app/api?username=glVerdi&show_icons=true&theme=dark&include_all_commits=true&count_private=true&locale=pt-br"/>
-  <img height="200" style="padding-right: 10px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=glVerdi&layout=compact&langs_count=16&theme=dark&locale=pt-br"/>
-</div>
+### 📗 Estudando
+
+<p align="left">
+  <img src = "https://skillicons.dev/icons?i=angular,typescript" alt="Angular, TypeScript" >
+</p>
