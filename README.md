@@ -15,7 +15,7 @@ Olá! Sou Gabriel Leoncio Verdi, formado em Ciência da Computação pela PUCRS.
 ### 🤖 Linguagens e tecnologias
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=java,c ,py,html,css,js" alt="Java, C, Python, HTML, CSS e JavaScript" />
+  <img src="https://skillicons.dev/icons?i=java,c,py,html,css,js" alt="Java, C, Python, HTML, CSS e JavaScript" />
 </p>
 
 ### 📗 Estudando
