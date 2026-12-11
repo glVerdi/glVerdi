@@ -29,6 +29,7 @@ Olá! Sou Gabriel Leoncio Verdi, formado em Ciência da Computação pela PUCRS.
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=angular,typescript" alt="Angular e TypeScript" />
+  <img src="https://img.shields.io/badge/PO--UI-Angular%20Components-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="PO-UI, biblioteca de componentes Angular" />
 </p>
 
 ---
